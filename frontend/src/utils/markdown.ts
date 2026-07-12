@@ -86,7 +86,7 @@ export function markdownToHtml(md: string): string {
     // Bold (**text**)
     result = result.replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");
     // Italic (*text*)
-    result = result.replace(/(?<!\*)\*([^\*]+?)\*(?!\*)/g, "<em>$1</em>");
+    result = result.replace(/(?<!\*)\*([^*]+?)\*(?!\*)/g, "<em>$1</em>");
     // Inline code (`code`)
     result = result.replace(/`([^`]+?)`/g, "<code>$1</code>");
     // Links [text](url)

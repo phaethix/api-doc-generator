@@ -27,9 +27,10 @@ export async function handler(req: Request): Promise<Response> {
     try {
       res = await route(req);
     } catch (e) {
+      const message = e instanceof Error ? e.message : "Internal server error";
       console.error("Unhandled error in route handler:", e);
       res = new Response(
-        JSON.stringify({ error: "Internal server error" }),
+        JSON.stringify({ error: message }),
         {
           status: 500,
           headers: { "Content-Type": "application/json", ...corsHeaders() },

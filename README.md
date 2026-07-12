@@ -93,7 +93,7 @@ flowchart LR
 - **⚡ Streaming AI** — Watch the AI generate your API spec in real-time via SSE, with live character count and elapsed time.
 - **🌙 Dark mode** — Full light/dark theme support across the entire UI.
 - **🐳 One-command deploy** — `docker-compose up --build` and you're running.
-- **🔒 Data never leaves your server** — All processing is local. No cloud, no telemetry, no vendor lock-in.
+- **🔒 Your specs stay local** — Pastes and OpenAPI imports are processed entirely on your machine. AI features send only your description to the LLM endpoint you configure (no other telemetry, no vendor lock-in).
 - **🏗️ Clean architecture** — Deno backend + React frontend + standalone GenAI module. Each layer independently testable.
 - **✅ Production-ready CI** — GitHub Actions with fmt → lint → type-check → test → build on every PR.
 
@@ -294,15 +294,7 @@ Copy `config/env.example` to `.env` and modify as needed.
 
 ### 🗺️ Roadmap
 
-| Status | Feature |
-|--------|---------|
-| 📋 | **Multiple LLM providers** — OpenAI, Anthropic, Ollama |
-| 📋 | **Swagger 2.0 import** — Support legacy specs |
-| 📋 | **OpenAPI file upload** — Upload `.json`/`.yaml` in UI |
-| 📋 | **YAML output** — Generate docs in YAML |
-| 📋 | **CLI mode** — `npx api-doc-gen spec.json -f markdown` |
-| 📋 | **Custom templates** — User-defined output templates (Handlebars) |
-| 📋 | **Postman collection export** — Export as Postman collection |
+The full, phased plan — including the upcoming Agent Platform evolution (Phase 4) and the hardening/adopton backlog (Phase 5) — lives in [Roadmap](ROADMAP.md).
 
 See the full [Roadmap](ROADMAP.md) for details and timelines.
 

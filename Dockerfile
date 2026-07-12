@@ -26,4 +26,4 @@ EXPOSE 8080
 # Start the server
 WORKDIR /app/backend
 ENTRYPOINT ["deno"]
-CMD ["run", "--allow-net", "--allow-read", "--allow-env", "--allow-write", "main.ts"]
+CMD ["run", "--allow-net", "--allow-read", "--allow-env", "main.ts"]

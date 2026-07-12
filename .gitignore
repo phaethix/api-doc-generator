@@ -38,3 +38,10 @@ coverage/
 # Temp
 tmp/
 temp/
+
+# AI tool local state (regenerable, editor/agent-specific)
+.claude/
+.codex/
+.cursor/
+.codegraph/
+.mcp.json

@@ -84,7 +84,7 @@ export function OutputPanel({
     // Highlight JSON syntax
     // Match strings (keys in key-value pairs or plain string values)
     escaped = escaped.replace(
-      /("(?:\\.|[^"\\])*")(\s*:)?|\b(true|false|null)\b|-?\d+(?:\.\d+)?(?:[eE][+\-]?\d+)?/g,
+      /("(?:\\.|[^"\\])*")(\s*:)?|\b(true|false|null)\b|-?\d+(?:\.\d+)?(?:[eE][+-]?\d+)?/g,
       (match, str, colon, keyword) => {
         let cls = "json-number";
         let text = match;
